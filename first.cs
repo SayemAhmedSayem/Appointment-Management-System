@@ -22,6 +22,9 @@ namespace HelloWorld
 		
 		string name = "John";
 		Console.WriteLine(name);
+		Console.WriteLine(10 - 4);  // 6
+		onsole.WriteLine(2 * 5);   // 10
+		Console.WriteLine(20 / 4);  // 5
     }
   }
 }
