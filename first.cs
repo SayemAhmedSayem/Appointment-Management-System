@@ -27,6 +27,8 @@ namespace HelloWorld
 		Console.WriteLine(20 / 4);  // 5
 		Console.WriteLine(3 + 3);    // 6
 		Console.WriteLine("3 + 3");  // 3 + 3
+		int myNum = 15;
+		Console.WriteLine(myNum);
     }
   }
 }
