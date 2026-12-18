@@ -35,6 +35,8 @@ namespace HelloWorld
 		char myLetter = 'D';
 		bool myBool = true;
 		string myText = "Hello";
+		string name = "John";
+		Console.WriteLine("Hello " + name);
     }
   }
 }
