@@ -37,6 +37,9 @@ namespace HelloWorld
 		string myText = "Hello";
 		string name = "John";
 		Console.WriteLine("Hello " + name);
+		
+		int x = 5, y = 6, z = 50;
+		Console.WriteLine(x + y + z);
     }
   }
 }
